@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Yash 👋
 
-<!--
-**yashe-dev/yashe-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gameplay Engineer with 5+ years of experience in mobile game development, specializing in Unity, C#, core gameplay systems and game architecture.
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Yashe Archive](https://github.com/yashe-archive)
+
+A curated collection of legacy game development projects, gameplay prototypes and technical showcases.
+
+## Technical Focus
+
+- Unity & C#
+- Gameplay systems and mechanics
+- Software architecture and design patterns
+- Performance optimization
+- Mobile and casual game development
+
+## Current Focus
+
+Expanding my technical portfolio across Unity, Unreal Engine, C# and Python.
